@@ -1,0 +1,18 @@
+
+# Large dataset files
+dataset/train.csv
+output/cleaned_retail_sales.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# Temporary files
+*.log
